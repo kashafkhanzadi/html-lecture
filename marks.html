@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="showing"></p>
+     
+    <input type="number" min="0" id="math">
+     <input type="number" min="0" id="phy"> 
+      <input type="number" min="0" id="chem">
+      <button onclick="criteria()">percentage</button>
+
+      <script>
+        function criteria(){
+            let math=document.getElementById("math").value;
+              let phy = document.getElementById("phy").value;
+              let chem =document.getElementById("chem").value;
+        
+
+        con_math=parseFloat(math)
+         con_phy=parseFloat(phy)
+          con_chem=parseFloat(chem)
+
+          let obt_marks = con_chem + con_math + con_phy;
+          let total=300;
+          let percentage = obt_marks / total * 100;
+
+         if(percentage >=80 && percentage<=90){
+            document.getElementById("showing").innerHTML= "A+ONE"
+         } else if (percentage>=60 && percentage<=79){
+             document.getElementById("showing").innerHTML= "A"
+         }else if(percentage>=40 && percentage<=59){
+            document.getElementById("showing").innerHTML= "B"
+         }else if(percentage>=30 && percentage<=39){
+             document.getElementById("showing").innerHTML= "C"
+         }else{
+            document.getElementById("showing").innerHTML= "FAIL"
+         }
+          }
+      </script>
+
+
+
+
+</body>
+</html>

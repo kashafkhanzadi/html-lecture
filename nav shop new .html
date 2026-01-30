@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <title>Bootstrap Example</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body class="p-3 m-0 border-0 bd-example m-0 border-0">
+    <h1> COSMETIC SHOP </h1>
+    <!-- Example Code Start-->
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card h-100">
+         <img src="7a5f1cdf81c82a7018fd890490fdaf84.jpg" height="400px">
+          <div class="card-body">
+            <h5 class="card-title">BEAUTY AND BEAST</h5>
+            <p class="card-text">It keeps the skin fresh and hydratedThe formula is lightweight and non-greasy.It gives long-lasting results throughout the day.The product has a pleasant and refreshing fragrance.</p>
+ <button onclick="innerscreen('product_detail_page.html','7a5f1cdf81c82a7018fd890490fdaf84.jpg','It keeps the skin fresh and hydratedThe formula is lightweight and non-greasy.It gives long-lasting results throughout the day.The product has a pleasant and refreshing fragrance.','BEAUTY AND BEAST')" type="button" class="btn btn-secondary">Secondary</button>
+</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+        <img src="12afd3e58c0b3b2880df4a24e6b382ab.jpg" height="400px">
+          <div class="card-body">
+            <h5 class="card-title">MAKE MORE BEATUTIFUL</h5>
+            <p class="card-text">Cosmetic products are designed to enhance personal appearance while supporting skin, hair, and body care through daily routines. They include a</p>
+               <button type="button" class="btn btn-secondary">Secondary</button>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+         <img src="86fd82abbbf304f3105447becdf54337.jpg" height="400px">
+          <div class="card-body">
+            <h5 class="card-title">LOOK CONFIDENCE</h5>
+            <p class="card-text">This cosmetic product is made with high-quality ingredients.
+
+It is gentle on the skin and suitable for daily use.
+
+The product helps to enhance natural beauty.
+
+It provides a smooth and flawless finish.
+
+This cosmetic is safe for all skin types.
+ <button type="button" class="btn btn-secondary">Secondary</button>
+</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+         <img src="GDHO6uNXwAAlmsd.jpg" height="400px">
+          <div class="card-body">
+            <h5 class="card-title">Enhance Your Natural Beauty</h5>
+            <p class="card-text">This cosmetic product helps you look beautiful and confThe packaging is attractive and travel-friendly.
+
+It boosts confidence by enhancing appearance.
+
+This product blends easily with the skin.
+
+It is a must-have item in your beauty routine.  <button type="button" class="btn btn-secondary">Secondary</button>
+</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+         <img src="img.png" height="400px">
+          <div class="card-body">
+            <h5 class="card-title">THIS MAKE LOOKING SO BEAUTIFUL</h5>  
+            <p class="card-text">It keeps the skin fresh and hydrated.
+
+The formula is lightweight and non-greasy.
+
+It gives long-lasting results throughout the day.
+
+The product has a pleasant and refreshing fragrance.
+
+It helps to improve skin texture.    <button type="button" class="btn btn-secondary">Secondary</button>
+
+
+</div>
+          
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100">
+         <img src="images (2).jpg" height="400px">
+          <div class="card-body">
+            <h5 class="card-title">Beauty That Speaks for Itself</h5>
+            <p class="card-text"> This cosmetic product is made with high-quality ingredients.
+
+It is gentle on the skin and suitable for daily use.
+
+The product helps to enhance natural beauty.
+
+It provides a smooth and flawless finish
+
+
+<button    type="button" class="btn btn-secondary">Secondary</button>
+
+</div>
+          
+        </div>
+    </div>
+    <!-- Example Code End -->
+
+
+<script>
+  function innerscreen(page, image, description , title){
+  const params= new URLSearchParams();
+  params.append('imageUrl', encodeURIComponent(image));
+  params.append('title', encodeURIComponent(title));
+  
+  
+  const url = `${page}?${params.toString()}`;
+  window.open(url, '_blank');
+  }
+</script>
+    
+  </body>
+</html>

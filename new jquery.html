@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+
+    <style>
+  .cont1{
+    height: 100px;
+    width: 100px;
+    outline: green solid ;
+  }
+</style>
+
+<body>
+  
+  <div id="cont1">Container 1</div>
+  <button id="btn1">fetching</button>
+
+  <script>
+    $(document).ready(
+        function(){
+            $("#btn1").click(
+                function(){
+                    $("#cont1"). addclass("cont").hide(1000)
+                }
+            )
+        }
+    )
+    
+    
+  </script>
+    
+</body>
+</html>

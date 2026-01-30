@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percentage Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            width: 320px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #6a82fb;
+            box-shadow: 0 0 5px rgba(106, 130, 251, 0.5);
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background: #6a82fb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #5a72e8;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>GUESS GAME</h2>
+
+
+        <input type="number" min="1" max="100" id="guess" placeholder="your guess">
+        
+        <p class="medium-text" id="result"></p>
+
+        <button onclick="gaming_guess()"> gaming_guess</button>
+    </div>
+
+    <script>
+       
+        function gaming_guess(){
+             let correct = 4
+          let user_guess= document.getElementById("guess").value;
+
+            if(user_guess> correct){
+                alert("GREATER THAN ONE CORRECT");
+                 document.getElementById("result").innerHTML = "GREATER THAN ONE CORRECT" ;
+            }
+           else if(user_guess < correct){
+            alert ("LESS THAN ONE CORRECT");
+            document.getElementById("result").innerHTML = "LESS THAN ONE CORRECT" ;
+           }
+           else{
+           alert ("CONGRATE YOUR GUESS IS CORRECT")
+            document.getElementById("result").innerHTML ="CONGRATE YOUR GUESS IS CORRECT"
+           }
+        }
+    </script>
+
+</body>
+</html>

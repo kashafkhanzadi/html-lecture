@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+          text-align: center;
+          font-size: 45px;
+          background-color: cadetblue;
+          
+        }
+
+    </style>
+</head>
+<body>
+    <p id="result"></p>
+    <input type="number" id="age">
+    <button onclick="criteria()">criteria</button>
+    <script>
+           function criteria(){
+         let enteredage = document.getElementById("age").value;
+         if(enteredage >=18){
+            document.getElementById("result").innerHTML="eligible" ;
+         }
+         else{
+            document.getElementById("result").innerHTML="you r not eligible" ;
+         }
+         
+        }
+
+    </script>
+</body>
+</html>

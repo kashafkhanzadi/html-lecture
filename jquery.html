@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>Document</title>
+
+    <style>
+        #cont1{
+width:90px;
+height:90px;
+outline: green solid;
+position: relative;
+        }
+    </style>
+</head>
+<body>
+    
+
+<button id="btn1">click</button><br><br>
+<p id="para">THE END</p>
+<img src="86fd82abbbf304f3105447becdf54337.jpg">
+<button id="btn1">showing</button>
+
+
+<div id="div"></div><br>
+<button id="btn2">Animate</button>
+
+<script>
+
+    $(document).ready(
+        function(){
+            $("#btn").click(function(){
+                $("#para").text("NEW SESSSION")
+                $("#para").css(
+                    {
+                        
+                    }
+                )
+            })
+
+           
+        }
+           
+    )
+    $("#btn2").click(
+        function(){
+            $("#img").fadeIn(1000)
+        }
+    )
+
+</script>
+
+
+</body>
+</html>

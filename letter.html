@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            width: 320px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #6a82fb;
+            box-shadow: 0 0 5px rgba(106, 130, 251, 0.5);
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background: #6a82fb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #5a72e8;
+        }
+
+        
+    </style>
+</head>
+<body>
+    
+   
+    <div class="container">
+        <h1>VOWEL LETTER</h1>
+    <input type="letter" id="letter" class="small-text" placeholder="entered letter">
+     <p id="result" class="medium-text" style="font-size: large;"></p>
+    <button onclick="vowels()">CHECK VOWELS</button>
+    </div>
+
+      <script>
+        function vowels(){
+          
+         let user_letter =  document.getElementById("letter").value;
+
+         if( user_letter=="a" || user_letter=="e" || user_letter =="i" ||user_letter=="o" || user_letter=="u"){
+         alert("vowels");
+         document.getElementById("result").innerHTML="vowels"
+         }
+       else{
+          alert("conseret");
+           document.getElementById("result").innerHTML="conserent"
+       }
+        }
+      </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>CHECK AGE</h1>
+    <input type="number" id="age" min="0" class="small-text" placeholder="entered your age">
+     <p id="result" class="medium-text" style="font-size: large;"></p>
+    <button onclick=" check_age()">checking age</button>
+    </div>
+    
+    <script>
+        function check_age(){
+            let user_age = document.getElementById("age").value;
+            if(user_age >0 && user_age <12){
+                 document.getElementById("result").innerHTML="CHILD"
+            }
+
+            else if(user_age>13 && user_age< 19){
+                document.getElementById("result").innerHTML="TEENGER"
+            }
+          else if(user_age>20 && user_age<64){
+             document.getElementById("result").innerHTML="ADULT"
+            }
+            else{
+                document.getElementById("result").innerHTML="SENIOR"
+            }
+          }
+
+    </script>
+</body>
+</html>

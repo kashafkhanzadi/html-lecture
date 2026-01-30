@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .mycontainer{
+        padding: 200px 150px;
+        max-width:  10px;
+        border:  red solid;
+        margin-left: 400px;
+        margin-top: 50px;
+    }
+    .medium-text{
+        margin-top:-200px;
+        text-align: center;
+        margin-left: -80px;
+    }
+     .email{
+        padding:10px;
+        border-radius: 10px;
+        margin-top: -100px;
+        margin-left: -120px;
+     }
+     .password{
+        padding:10px;
+        border-radius: 10px;
+        margin-top: -100px;
+        margin-left: -120px;
+     }
+     .mybtn{
+         outline: white solid;
+    padding: 10px 100px;
+    margin-top: 20px;
+    margin-right:25px;
+     border-radius: 10px;
+    margin-left: -120px;
+   
+
+     }
+    </style>
+
+</head>
+<body>
+      
+     <div class="mycontainer">
+        <div class="medium-text"><h1>Instagram</h1></div>
+        <div>
+            <input type="email" class="email" id="email" placeholder="Enter your email and phone number"><br><br>
+            <input type="password" class="password" id="password" placeholder="Enter your password"><br>
+
+            <button onclick="LOGIN()" type="button" class="mybtn">Login</button>
+        </div>
+    </div>
+
+    <script>
+        let me_email="email"
+        let password="password"
+
+        function LOGIN(){
+            let entered_email=document.getElementById("email").value
+            let entered_password=document.getElementById("password").value
+             
+            if(my_email==entered_email){
+                if(password==entered_password){
+                    window.location.href=""
+                }
+            }
+        }
+    </script>
+
+
+     
+
+
+</body>
+</html>

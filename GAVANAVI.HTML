@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="conversion"></p>
+    <p id="euro"></p>
+    <button onclick ="darham_to_pkr(67)">darham_to_pkr</button>
+    <button onclick="euro_to_pkr(50)">euro_to_pkr</button>
+
+    <script>
+        function darham_to_pkr(darham){
+            document.getElementById("conversion").innerHTML="converting"+darham+ " darham-into-pkr="+darham*381.88
+        }
+        function euro_to_pkr(euro){
+            document.getElementById("conversion").innerHTML="converting"+euro+ "euro_to_pkr="+euro*391.431;
+        } 
+    </script>
+</body>
+</html>

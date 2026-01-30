@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>currency uptade</title>
+</head>
+<body>
+    <label for="currencyselect" style="color: antiquewhite;">select currency</label>
+    <select id="selectcurrency"name="currency_list">
+     <option value="USD">usd</option>
+     <option value="DINAR">dinar</option>
+     <option value="CAD">cad</option>
+     <option value="riyal">riyal</option>
+     </select>
+     <script>
+          function dollar_to_pkr(){
+            let user_input=document.getElementById("user_input").value;
+            let entered_currency=document.getElementById("currentselect").value;
+
+            if(enter_currenct==CAD){
+                document.getElementById("selectcurrencydisplay").innerHTML=entered_currency;
+                document.getElementById("result").innerHTML=entered_currency;
+                document.getElementById("result").innerHTML=user_input *280.22
+            }
+            //Display in the paragraph element
+            }
+          
+
+     </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="show" style="font-size: large; "></p>
+    
+    <button onclick="multiple(3 , 4)">multiple</button>
+    <button onclick="divide(4,5)">divide</button>
+
+ <script>
+    function multiple(num1 ,num2){
+        document.getElementById("show").innerHTML= num1 * num2;
+    }
+    function divide(num1 , num2){
+        document.getElementById("show").innerHTML=num1 / num2;
+    }
+ </script>
+
+</body>
+</html>

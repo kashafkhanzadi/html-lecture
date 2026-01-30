@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <title>Bootstrap Example</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body class="p-3 m-0 border-0 bd-example m-0 border-0">
+
+    <button onclick="dollar_to_pkr()"type ="button" class="btn btn-outline-primary">dollar_to_pkr</button>
+    <button onclick="riyal_to_pkr()" type="button" class="btn btn-outline-secondary">riyal_to_pkr</button>
+   <button onclick="euro_to_pkr()" type="button" class="btn btn-outline-info">euro_to_pkr</button>
+
+  </body>
+</html>
+</head>
+
+<body>
+     <p id="disp_dollar">dollar to pkr</p>
+     <p id="disp_riyal">riyal to pkr</p>
+     <p id="disp_euro">euro to pkr</p>
+    <input type="number" min="1" id="dollar">
+    <input type="number" min="1" id="riyal">
+    <input type="number" min="1" id="euro">
+    
+    <script>
+       function dollar_to_pkr(){
+        let entered_dollar=document.getElementById("dollar").value;
+        document.getElementById("disp_dollar").innerHTML=entered_dollar*280.22;
+       }
+        function riyal_to_pkr(){
+             let entered_riyal=document.getElementById("riyal").value;
+        document.getElementById("disp_riyal").innerHTML=entered_riyal*74.70;
+        }
+           function euro_to_pkr(){
+        let entered_euro=document.getElementById("euro").value;
+        document.getElementById("disp_euro").innerHTML=entered_euro*326.51;
+       }
+
+    </script>
+
+</body>
+</html>

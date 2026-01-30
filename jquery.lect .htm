@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+
+<p id="par2">something worng</p>
+<button id="btn2">click</button>
+
+    
+
+   <input id="inp">
+   <button id="btn1">showing</button>
+    <p id="par1">this is old para</p>
+    
+    
+
+
+    <script>
+        $(document).ready(
+            function(){
+           $("#btn2").click(
+            function(){
+                $("#par2").text("sidra pgl h")
+                alert("kashaf gndi h")
+            }
+           )     
+    
+           $("#btn1").click(
+            function(){
+                getting = $("#inp").val()
+                $("#par1").text(getting)
+            }
+           )
+           
+        })
+    </script>
+</body>
+</html>
